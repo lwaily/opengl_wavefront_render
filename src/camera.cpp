@@ -1,4 +1,4 @@
-#include "../camera.hpp"
+#include "../include/camera.hpp"
 
 camera::camera(unsigned int program, float asp_rat) {
     fov = 90.0f;
@@ -34,6 +34,12 @@ void camera::move(GLFWwindow **window) {
     }
     if(glfwGetKey(*window, GLFW_KEY_S) == GLFW_PRESS) {
         pos -= speed * front;
+    }
+    if(glfwGetKey(*window, GLFW_KEY_A) == GLFW_PRESS) {
+        pos -= glm::normalize(glm::cross(front, glm::vec3(0.0f, 1.0f, 0.0f))) * speed;
+    }
+    if(glfwGetKey(*window, GLFW_KEY_D) == GLFW_PRESS) {
+        pos += glm::normalize(glm::cross(front, glm::vec3(0.0f, 1.0f, 0.0f))) * speed;
     }
     if(glfwGetKey(*window, GLFW_KEY_UP) == GLFW_PRESS) {
         pos.y += speed;

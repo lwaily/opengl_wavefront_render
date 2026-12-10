@@ -1,4 +1,4 @@
-#include "../shader.hpp"
+#include "../include/shader.hpp"
 #include <glm/gtc/type_ptr.hpp>
 
 std::string read_src(std::string filename) {

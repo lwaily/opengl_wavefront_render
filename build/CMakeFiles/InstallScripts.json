@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/yas/yenderer/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,4 +1,4 @@
-#include "../vertex_buffer.hpp"
+#include "../include/vertex_buffer.hpp"
 
 void vertex_buffer::setup(size_t size, const std::vector<vertex>& data) {
 

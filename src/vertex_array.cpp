@@ -1,4 +1,4 @@
-#include "../vertex_array.hpp"
+#include "../include/vertex_array.hpp"
 
 vertex_array::vertex_array() {
     glGenVertexArrays(1, &id);

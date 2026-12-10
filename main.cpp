@@ -4,10 +4,6 @@
 #include "mesh.hpp"
 #include "vertex.hpp"
 
-#include <iostream>
-
-#include "fast_obj.h"
-
 #define SCRW 1280
 #define SCRH 720
 
@@ -17,7 +13,7 @@ int main(void) {
 
     program shader_p("shader/vert.glsl", "shader/frag.glsl");
 
-    mesh_data cube_mesh = load_obj("assets/gato/cat_triangulated.obj");
+    mesh_data cube_mesh = load_obj("assets/cube/cube.obj");
     mesh block(shader_p.p_id, &cube_mesh);
 
     camera cam(shader_p.p_id, (float)SCRW / (float)SCRH);
@@ -36,7 +32,7 @@ int main(void) {
         cam.speed *= deltatime;
 
         block.translate(glm::vec3(0.0f, 3 * glm::sin(glm::radians(glfwGetTime()*200)), 0.0f), deltatime);
-        block.rotate(50.0f, deltatime, glm::vec3(0.0f, 1.0f, 0.0f));
+        block.rotate(500.0f, deltatime, glm::vec3(0.0f, 1.0f, 0.0f));
 
 
         glfwPollEvents();

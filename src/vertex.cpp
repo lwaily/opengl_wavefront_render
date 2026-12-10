@@ -1,8 +1,5 @@
-#include "../vertex.hpp"
-#include "../fast_obj.h"
-
-#include <iostream>
-
+#include "../include/vertex.hpp"
+#include "../include/fast_obj.h"
 
 mesh_data load_obj(std::string filepath) {
     fastObjMesh *mesh = fast_obj_read(filepath.c_str());
@@ -30,13 +27,7 @@ mesh_data load_obj(std::string filepath) {
         inds.push_back(i);
     }
 
-
     data.v = verts;
     data.indices = inds;
-    std::cout <<"mesh face count: "<< mesh->face_count << '\n';
-
-    for (int i = 0; i < 10; i++)
-        std::cout << (int)mesh->face_vertices[i] << ' ';
-
     return data;
 }

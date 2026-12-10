@@ -1,0 +1,62 @@
+[
+{
+  "directory": "/home/yas/yenderer/build",
+  "command": "/usr/sbin/c++  -I/home/yas/yenderer/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/yenderer.dir/main.cpp.o -c /home/yas/yenderer/main.cpp",
+  "file": "/home/yas/yenderer/main.cpp",
+  "output": "CMakeFiles/yenderer.dir/main.cpp.o"
+},
+{
+  "directory": "/home/yas/yenderer/build",
+  "command": "/usr/sbin/c++  -I/home/yas/yenderer/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/yenderer.dir/src/camera.cpp.o -c /home/yas/yenderer/src/camera.cpp",
+  "file": "/home/yas/yenderer/src/camera.cpp",
+  "output": "CMakeFiles/yenderer.dir/src/camera.cpp.o"
+},
+{
+  "directory": "/home/yas/yenderer/build",
+  "command": "/usr/sbin/c++  -I/home/yas/yenderer/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/yenderer.dir/src/mesh.cpp.o -c /home/yas/yenderer/src/mesh.cpp",
+  "file": "/home/yas/yenderer/src/mesh.cpp",
+  "output": "CMakeFiles/yenderer.dir/src/mesh.cpp.o"
+},
+{
+  "directory": "/home/yas/yenderer/build",
+  "command": "/usr/sbin/c++  -I/home/yas/yenderer/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/yenderer.dir/src/shader.cpp.o -c /home/yas/yenderer/src/shader.cpp",
+  "file": "/home/yas/yenderer/src/shader.cpp",
+  "output": "CMakeFiles/yenderer.dir/src/shader.cpp.o"
+},
+{
+  "directory": "/home/yas/yenderer/build",
+  "command": "/usr/sbin/c++  -I/home/yas/yenderer/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/yenderer.dir/src/vertex.cpp.o -c /home/yas/yenderer/src/vertex.cpp",
+  "file": "/home/yas/yenderer/src/vertex.cpp",
+  "output": "CMakeFiles/yenderer.dir/src/vertex.cpp.o"
+},
+{
+  "directory": "/home/yas/yenderer/build",
+  "command": "/usr/sbin/c++  -I/home/yas/yenderer/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/yenderer.dir/src/vertex_array.cpp.o -c /home/yas/yenderer/src/vertex_array.cpp",
+  "file": "/home/yas/yenderer/src/vertex_array.cpp",
+  "output": "CMakeFiles/yenderer.dir/src/vertex_array.cpp.o"
+},
+{
+  "directory": "/home/yas/yenderer/build",
+  "command": "/usr/sbin/c++  -I/home/yas/yenderer/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/yenderer.dir/src/vertex_buffer.cpp.o -c /home/yas/yenderer/src/vertex_buffer.cpp",
+  "file": "/home/yas/yenderer/src/vertex_buffer.cpp",
+  "output": "CMakeFiles/yenderer.dir/src/vertex_buffer.cpp.o"
+},
+{
+  "directory": "/home/yas/yenderer/build",
+  "command": "/usr/sbin/c++  -I/home/yas/yenderer/include -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/yenderer.dir/src/window.cpp.o -c /home/yas/yenderer/src/window.cpp",
+  "file": "/home/yas/yenderer/src/window.cpp",
+  "output": "CMakeFiles/yenderer.dir/src/window.cpp.o"
+},
+{
+  "directory": "/home/yas/yenderer/build",
+  "command": "/usr/sbin/cc  -I/home/yas/yenderer/include -O3 -DNDEBUG -std=gnu17 -o CMakeFiles/yenderer.dir/src/glad.c.o -c /home/yas/yenderer/src/glad.c",
+  "file": "/home/yas/yenderer/src/glad.c",
+  "output": "CMakeFiles/yenderer.dir/src/glad.c.o"
+},
+{
+  "directory": "/home/yas/yenderer/build",
+  "command": "/usr/sbin/cc  -I/home/yas/yenderer/include -O3 -DNDEBUG -std=gnu17 -o CMakeFiles/yenderer.dir/src/fast_obj.c.o -c /home/yas/yenderer/src/fast_obj.c",
+  "file": "/home/yas/yenderer/src/fast_obj.c",
+  "output": "CMakeFiles/yenderer.dir/src/fast_obj.c.o"
+}
+]
