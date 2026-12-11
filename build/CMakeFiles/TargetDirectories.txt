@@ -1,3 +1,0 @@
-/home/yas/yenderer/build/CMakeFiles/yenderer.dir
-/home/yas/yenderer/build/CMakeFiles/edit_cache.dir
-/home/yas/yenderer/build/CMakeFiles/rebuild_cache.dir
