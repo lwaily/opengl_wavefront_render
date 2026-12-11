@@ -7,28 +7,14 @@
 #define SCRW 1280
 #define SCRH 720
 
-mesh_data selector(char* str) {
-    mesh_data newMesh;
-    if(!strcmp("cube",str))
-        newMesh = load_obj("assets/cube/cube.obj");
-    else if(!strcmp("gato",str))
-        newMesh = load_obj("assets/gato/cat_triangulated.obj");
-    return newMesh;
-}
-
-int main(int argc, char** argv) {
+int main(void) {
 
     GLFWwindow *window = window_init(SCRW, SCRH, "bruh", 3, 3);
-    
+
     program shader_p("shader/vert.glsl", "shader/frag.glsl");
-   
-    mesh_data newMesh;
-    if(argc == 2)
-        newMesh = selector(argv[1]);
-    // default
-    else
-        newMesh = load_obj("assets/cube/cube.obj");
-    mesh block(shader_p.p_id, &newMesh);
+
+    mesh_data cube_mesh = load_obj("assets/cube/cube.obj");
+    mesh block(shader_p.p_id, &cube_mesh);
 
     camera cam(shader_p.p_id, (float)SCRW / (float)SCRH);
 
