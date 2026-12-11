@@ -1,3 +1,0 @@
-/home/ally/Documents/my-programs/forked-projects/opengl_wavefront_render/build/CMakeFiles/yenderer.dir
-/home/ally/Documents/my-programs/forked-projects/opengl_wavefront_render/build/CMakeFiles/edit_cache.dir
-/home/ally/Documents/my-programs/forked-projects/opengl_wavefront_render/build/CMakeFiles/rebuild_cache.dir
